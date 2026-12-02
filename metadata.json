@@ -1,0 +1,10 @@
+{
+  "name": "NearChat",
+  "description": "Lightweight offline-first private messaging over local Wi-Fi, peer-to-peer WebRTC, and Bluetooth.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
